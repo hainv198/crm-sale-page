@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block access to sensitive system directories and files
+    RedirectMatch 404 /\.(git|env|editorconfig|gitattributes|gitignore)
+    RedirectMatch 404 ^/(app|bootstrap|config|database|resources|routes|storage|tests|vendor)
+    RedirectMatch 404 \.(sqlite|sql|log|json|lock|xml|yml|yaml|md|txt)$
+
+    # Route all traffic to the public directory
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

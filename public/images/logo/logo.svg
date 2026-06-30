@@ -1,0 +1,8 @@
+﻿<svg width="160" height="32" viewBox="0 0 160 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="32" height="32" rx="8" fill="#1063e9"/>
+<rect x="8" y="8" width="4" height="16" rx="2" fill="white"/>
+<rect x="14" y="13" width="4" height="11" rx="2" fill="white" fill-opacity="0.9"/>
+<rect x="20" y="10" width="4" height="14" rx="2" fill="white" fill-opacity="0.7"/>
+<text x="40" y="13" font-family="Arial Black, Arial, sans-serif" font-size="11" font-weight="900" fill="#1063e9" letter-spacing="1">CRM</text>
+<text x="40" y="27" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#374151" letter-spacing="0.5">Hainv</text>
+</svg>
